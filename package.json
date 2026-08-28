@@ -1,30 +1,32 @@
 {
   "name": "oceanos",
-  "version": "1.0.0",
-  "description": "A light-weight Operating System made for the web",
-  "main": "src/index.js",
+  "version": "1.1.0",
+  "description": "OceanOS — a Material 3 web-based operating system. Window manager, filesystem, and desktop apps in vanilla JS + Vite.",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "vite"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"No tests yet\" && exit 0"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/notunk0wn23/OceanOS.git"
+    "url": "git+https://github.com/spacedouut/OceanOS.git"
   },
   "keywords": [
     "os",
     "operating-system",
     "oceanos",
     "webos",
-    "WebOS"
+    "material-3",
+    "window-manager"
   ],
   "author": "spaced",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/notunk0wn23/OceanOS/issues"
+    "url": "https://github.com/spacedouut/OceanOS/issues"
   },
-  "homepage": "https://github.com/notunk0wn23/OceanOS#readme",
+  "homepage": "https://github.com/spacedouut/OceanOS#readme",
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
