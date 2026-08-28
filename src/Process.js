@@ -1,5 +1,2 @@
-export class Process {
-    constructor(pid, config) {
-        
-    }
-}
+// Legacy re-export — prefer `from './kernel/Process.js'`
+export { Process } from './kernel/Process.js';
